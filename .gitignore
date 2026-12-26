@@ -1,0 +1,32 @@
+# Gizli bilgiler ve yerel ayarlar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python ve sanal ortamlar
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Log, gecici ve sistem dosyalari
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+# Buyuk veri setleri ve model ciktilari
+*.csv
+*.parquet
+*.pkl
+*.joblib
+*.bin
+*.pt
+catboost_info/
+data/
+models/
